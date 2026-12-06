@@ -22,6 +22,7 @@ Step-by-step procedures and workflows.
 - Creating a Python project
 - Creating a web application
 - Azure deployment
+- [Windows development environment setup](guides/windows-dev-setup.md)
 
 ## Snippets
 
