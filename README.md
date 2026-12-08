@@ -13,6 +13,9 @@ Quick reference for frequently used tools.
 - [Node.js, npm & fnm](cheatsheets/node-npm.md)
 - [SSH](cheatsheets/ssh.md)
 - [VS Code](cheatsheets/vscode.md)
+- [Node.js, npm & fnm](cheatsheets/node-npm.md)
+- [PowerShell — Windows terminal & scripting](cheatsheets/powershell.md)
+- [VS Code — Development environment & productivity](cheatsheets/vscode.md)
 
 ## Guides
 
@@ -23,6 +26,11 @@ Step-by-step procedures and workflows.
 - Creating a web application
 - Azure deployment
 - [Windows development environment setup](guides/windows-dev-setup.md)
+- [Starting a new Python project](guides/new-python-project.md)
+- [Starting a new web application](guides/new-web-project.md)
+- [AI-Assisted Development Workflow](guides/ai-assisted-development.md)
+- [Quantitative Research Workflow](guides/quant-research-workflow.md)
+- [LLM Project Architecture](guides/llm-project-architecture.md)
 
 ## Snippets
 
@@ -45,3 +53,11 @@ Reusable code, utilities and commands.
 - Prefer reproducible environments.
 - Keep dependencies isolated by project.
 - Never store credentials or API keys in this repository.
+
+## Templates
+
+Reusable development and AI agent instructions.
+
+- [CLAUDE.md — Personal development instructions](templates/CLAUDE.md)
+- [AGENTS.md — Global Codex instructions](templates/AGENTS.md)
+- [Extended AI development instructions](templates/claude-extended.md)
